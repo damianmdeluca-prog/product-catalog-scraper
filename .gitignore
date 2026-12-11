@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.log
+output/
+.scrapy/
+*.db
+*.csv
+.venv/
+venv/
+.env
+
+# Exceptions: force inclusion of sample files
+!examples/
+!examples/*.csv
+!examples/*.db

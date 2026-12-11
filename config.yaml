@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# Scraper configuration
+# Edit this file to change the behaviour of the application.
+# You do NOT need to modify any Python file.
+# ---------------------------------------------------------------------------
+
+scraper:
+  # Category to extract.
+  # Leave it empty ("") to extract ALL 500 products.
+  # Use the exact category name shown on the site, e.g. "Sports", "Electronics".
+  category: ""
+
+output:
+  # Folder where results are written. Created automatically if missing.
+  # You can use a custom folder name or an absolute path.
+  db_path: "output/products.db"
+  csv_path: "output/products.csv"
